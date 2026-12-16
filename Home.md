@@ -1,0 +1,1 @@
+Student Information System (SIS)\nC++ CLI application using libpqxx and PostgreSQL, orchestrated with Bash scripts and Docker (no docker-compose.yml).1
