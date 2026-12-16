@@ -1,0 +1,3 @@
+Week 3 - C++ CRUD, CI, and Release v1.0
+
+Implemented C++ CLI CRUD (add, list, update, delete) with libpqxx transactions, validation, and [INFO]/[ERROR] logging.
